@@ -6,6 +6,7 @@ This project consists of 7 separate parts, where each part has its own separate 
 
 The 7 separate parts are:
   
+  
 
 1. Webpage altering functions.
 
@@ -20,6 +21,7 @@ The 7 separate parts are:
 6. Code for handling buffers so the webGL canvas(es) knows what to draw.
 
 7. The schläfli function itself which generates buffers from schläfli symbols.
-
+  
+  
 
 These separate parts are to be made in such a way that they work independently of each other, thus making them easily replaceable if desired or necessary.
