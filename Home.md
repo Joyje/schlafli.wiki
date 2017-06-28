@@ -4,8 +4,8 @@
 
 This project consists of 7 separate parts, where each part has its own separate wiki page.
 
-The 7 separate parts are:  
-
+The 7 separate parts are:
+  
 
 1. Webpage altering functions.
 
