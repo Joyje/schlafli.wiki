@@ -6,7 +6,7 @@ This project consists of 7 separate parts, where each part has its own separate 
 The 7 separate parts are:
 
 
-1. [Webpage altering functions.](https://github.com/Joyje/schlafli/wiki/WebAlterer)
+1. [Webpage altering.](https://github.com/Joyje/schlafli/wiki/WebAlterer)
 2. [Code for handling any number of webGL canvases in such a way that they are easily addable to a webpage, app or any program that can utilize JavaScript.](https://github.com/Joyje/schlafli/wiki/WebGL)
 3. [Shaders.](https://github.com/Joyje/schlafli/wiki/Shaders)
 4. [Bridge between Matrix math libraries and shaders + GLcontext.](https://github.com/Joyje/schlafli/wiki/Bridge)
