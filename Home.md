@@ -15,4 +15,4 @@ The 7 separate parts are:
 7. [The schläfli function itself which generates buffers from schläfli symbols.](https://github.com/Joyje/schlafli/wiki/Schlafli)
 
 
-These separate parts are to be made in such a way that they work independently of each other, thus making them easily replaceable if desired.
+These separate parts are to be made in such a way that they work independently of each other, thus making them easily replaceable and easily ported if desired.
