@@ -1,1 +1,1 @@
-This is what translates any Matrix math libraries functions into what is used by the WebGL context.
+This is what translates any Matrix math libraries functions into what is used by the modules for WebGL context and shaders.
