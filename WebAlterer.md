@@ -5,3 +5,6 @@ In the schläfli project, this is used to add a WebGL canvas to any desired HTML
 ## Web Altering Functions ##
 
 1. ChildAppender: add any child element to any element on the page containing the specified class name.
+
+
+### Relevant Files ###
