@@ -18,3 +18,4 @@ Before anything like this is attempted, we should code the illustrator in such a
 ### Relevant Files ###
 
 [Sylvester.js](schlafli/sylvester.js)
+[glUtils.js](schlafli/glUtils.js)
