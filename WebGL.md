@@ -2,3 +2,5 @@ This is the module that creates the WebGL context and makes sure the canvas is d
 
 
 ### Relevant Files ###
+
+[WebGL.js](schlafli/WebGL.js)
