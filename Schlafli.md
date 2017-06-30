@@ -2,3 +2,5 @@ This is the schläfli projects main module. This module calculates the shape of 
 
 
 ### Relevant Files ###
+
+[schlafli.js](schlafli/schlafli.js)
