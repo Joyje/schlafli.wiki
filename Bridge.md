@@ -2,4 +2,4 @@ This is what translates any Matrix math libraries functions into what is used by
 
 ### Relevant Files ###
 
-[Matrix.js](schlafli/Matrix.js)
+[Matrix.js](https://github.com/Joyje/schlafli/blob/master/Matrix.js)
