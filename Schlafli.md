@@ -3,4 +3,4 @@ This is the schläfli projects main module. This module calculates the shape of 
 
 ### Relevant Files ###
 
-[schlafli.js](schlafli/schlafli.js)
+[schlafli.js](https://github.com/Joyje/schlafli/blob/master/schlafli.js)
