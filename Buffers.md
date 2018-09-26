@@ -3,4 +3,4 @@ This module handles the buffers. This is the module that will make it possible t
 
 ### Relevant Files ###
 
-[Buffers.js](schlafli/Buffers.js)
+[Buffers.js](https://github.com/Joyje/schlafli/blob/master/Buffers.js)
