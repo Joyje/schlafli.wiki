@@ -17,5 +17,5 @@ Before anything like this is attempted, we should code the illustrator in such a
 
 ### Relevant Files ###
 
-[Sylvester.js](schlafli/sylvester.js)  
-[glUtils.js](schlafli/glUtils.js)
+[Sylvester.js](https://github.com/Joyje/schlafli/blob/master/sylvester.js)  
+[glUtils.js](https://github.com/Joyje/schlafli/blob/master/glUtils.js)
