@@ -9,4 +9,4 @@ In the schläfli project, this is used to add a WebGL canvas to any desired HTML
 
 ### Relevant Files ###
 
-[ChildAppender.js](schlafli/ChildAppender.js)
+[ChildAppender.js](schlafli/blob/master/ChildAppender.js)
